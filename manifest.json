@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Oxo Bridge",
+  "version": "0.1.0",
+  "description": "Send a browser tab's audio to Oxo Simple or Oxo Drums running in your DAW on this computer.",
+  "minimum_chrome_version": "116",
+  "permissions": ["tabCapture", "activeTab", "offscreen"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Oxo Bridge",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "commands": {
+    "toggle-send": {
+      "suggested_key": { "default": "Alt+Shift+O" },
+      "description": "Send this tab to Oxo Simple / Oxo Drums, or stop sending"
+    }
+  }
+}
